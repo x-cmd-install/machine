@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 34213952,
       "digest": null,
-      "download_count": 4581844,
+      "download_count": 4583041,
       "created_at": "2019-09-02T12:02:04Z",
       "updated_at": "2019-09-02T12:02:08Z",
       "browser_download_url": "https://github.com/docker-archive-public/docker.machine/releases/download/v0.16.2/docker-machine-Linux-x86_64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 29082112,
       "digest": null,
-      "download_count": 10089,
+      "download_count": 10090,
       "created_at": "2019-09-02T12:02:10Z",
       "updated_at": "2019-09-02T12:02:15Z",
       "browser_download_url": "https://github.com/docker-archive-public/docker.machine/releases/download/v0.16.2/docker-machine-Windows-i386.exe"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 34462720,
       "digest": null,
-      "download_count": 137044,
+      "download_count": 137078,
       "created_at": "2019-09-02T12:02:17Z",
       "updated_at": "2019-09-02T12:02:23Z",
       "browser_download_url": "https://github.com/docker-archive-public/docker.machine/releases/download/v0.16.2/docker-machine-Windows-x86_64.exe"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 575,
       "digest": null,
-      "download_count": 2905,
+      "download_count": 2906,
       "created_at": "2019-09-02T12:02:25Z",
       "updated_at": "2019-09-02T12:02:25Z",
       "browser_download_url": "https://github.com/docker-archive-public/docker.machine/releases/download/v0.16.2/sha256sum.txt"
